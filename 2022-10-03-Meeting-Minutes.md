@@ -1,5 +1,7 @@
 # October 3, 2022
 
+[Meeting Recording](https://zoom.us/rec/play/AmRLZnmB_G5Vr_wvko63bhIQ1qpEXh6261UK3oG6DQ8s5m9GfUOVmszfCUR5MD3QENJKSjvqdn0ZCjaH.6rSIaLPwSyJ-rAlY?continueMode=true)
+
 ## Agenda
 * Reviewing the [draft conceptual architecture](https://github.com/tkuhrt/owf-architecture-task-force/blob/main/docs/conceptual-architecture.md) and making live updates
 * Determining next steps
