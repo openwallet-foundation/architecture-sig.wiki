@@ -1,10 +1,10 @@
 # October 3, 2022
 
-## Agenda:
+## Agenda
 * Reviewing the [draft conceptual architecture](https://github.com/tkuhrt/owf-architecture-task-force/blob/main/docs/conceptual-architecture.md) and making live updates
 * Determining next steps
 
-## Attendees:
+## Attendees
 * Tracy Kuhrt, Accenture
 * Andrew Hughes, Ping Identity
 * Drummond Reed, Avast
