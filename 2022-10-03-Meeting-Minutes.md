@@ -15,7 +15,7 @@
 * Kolowole
 * Lucy Yang
 * Orie Steele, Transmute
-* Thomas 
+* Thomas Schwarz
 * Shawn Butterfield, Salesforce
 * Troy Ronda, Avast
 * Eu Gene Lim, Accenture
