@@ -47,7 +47,16 @@
 * [tigress](https://datatracker.ietf.org/group/tigress/about/) is working on keys for cars and credential exchange mechanisms ([IETF 114](https://www.ietf.org/how/meetings/114/) had an in-depth presentation that talked about delegation and attenuation related to digital keys for hotels and cars)
 
 ### Event Ticket Use Case
+* Reviewed the [Event Ticket Use Case](https://github.com/openwallet-foundation/architecture-task-force/blob/main/docs/use-cases/event-use-case.md)
+* Can we identify the delta from other use case documents? For example, W3C VC use cases has the event use case included
+* What are the use cases that are not well documented in the industry?
+* Pick a few canonical use cases to go deep on to flush out the requirements and use these as a test for the architecture.
+* How do we connect the work that is being done in this group to the larger community and contributors?
 
 ## Next Steps
 * List of links to the use cases that have been developed [all]
 * List of standards that we want the wallet to support [all]
+* Agree on list of canonical use cases that we want to focus deeply on. What are the use cases that you feel MUST be covered by the work of the OWF? [all]
+  - Created [thread on Discord to capture Use Cases](https://discord.com/channels/1022962884864643214/1029105393902813285)
+
+
