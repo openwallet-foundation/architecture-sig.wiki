@@ -12,6 +12,7 @@
 
 ## Use Case Brainstorm
 * We added a number of use cases to the [Google Sheet](https://docs.google.com/spreadsheets/d/1kB0mnuE8yx4yfP_bVoRjnJzfT2eHkD_POxrjtnzYiKs/edit#gid=0)
+* Please continue to add use cases to the Google Sheet
 
 ## Standards Brainstorm
 * We did not have the opportunity to get to this activity. Please update the [Google Sheet](https://docs.google.com/spreadsheets/d/1kB0mnuE8yx4yfP_bVoRjnJzfT2eHkD_POxrjtnzYiKs/edit#gid=672174824) with standards that we should know about within the OWF
