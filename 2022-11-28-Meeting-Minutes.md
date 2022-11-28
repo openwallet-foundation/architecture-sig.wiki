@@ -1,4 +1,4 @@
-Recording (link to come)
+[Recording](https://zoom.us/rec/play/TDpWZt3mYvzpOCLk6D6BNeXgp-dOvOYtAly4cMxnxJVvtn5J70Scrq4lRg-ZPQVD3bwWVAYWa_9vKqI.LrGa1VexxcwGa-JJ?continueMode=true&_x_zm_rtaid=1toZHWSVSiOs8FXAPaE7_A.1669661898826.dc18576036ee00a3d0236dfe043e8479&_x_zm_rhtaid=270)
 
 # Agenda
 * Introductions
