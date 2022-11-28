@@ -8,7 +8,7 @@ Recording (link to come)
 # Discussion
 
 ## Update on Task Force
-* Tracy provided an update on where we have been, what we have done, and moving forward
+* Tracy provided an update on where we have been and what we have done
   * [Conceptual Architecture Diagram](https://github.com/openwallet-foundation/architecture-task-force/blob/main/docs/architecture/conceptual-architecture.md)
   * [Use Case Diagram](https://github.com/openwallet-foundation/architecture-task-force/blob/main/docs/use-cases/use-cases.md)
   * Specific Use Case Write-ups
@@ -17,7 +17,7 @@ Recording (link to come)
   * Presentations on Existing Wallet Solutions
     * [Farm Worker Use Case](https://github.com/openwallet-foundation/architecture-task-force/wiki/2022-10-31-Meeting-Minutes)
     * [LA Wallet](https://github.com/openwallet-foundation/architecture-task-force/wiki/2022-11-21-Meeting-Minutes)
-* Moving forward:
+* Discussion about what this task force focuses on moving forward:
   * Focus on the core components and capabilities that will be required regardless of the use case
   * Focus on interoperability and certification of wallets that meet interoperable guidelines
 
