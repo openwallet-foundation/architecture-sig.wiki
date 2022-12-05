@@ -9,6 +9,7 @@ Recording (to come)
 * Question and Answer ensued
 
 # Chat
+```
 11:02:31 From Daniel Bachenheimer to Everyone:
 	Android | iOS
 	Join a meeting.
@@ -208,3 +209,5 @@ Recording (to come)
 	Thank you!
 11:59:26 From Judith Fleenor (Trust Over IP) to Everyone:
 	Oh just what we need another group to monitor LOL
+```
+
