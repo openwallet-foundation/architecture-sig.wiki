@@ -6,7 +6,7 @@ Recording (to come)
 
 # Discussion
 * Brandon Muramatsu demoed the [Learner Credential Wallet](https://lcw.app/) ([source code](https://github.com/digitalcredentials/learner-credential-wallet))
-* Question and Answer ensued
+* Questions and Answers ensued
 
 # Chat
 ```
