@@ -11,3 +11,4 @@ Upcoming topics:
 * January 9: proprietary architectural variant of the [European Digital Identity Wallet](https://ec.europa.eu/info/strategy/priorities-2019-2024/europe-fit-digital-age/european-digital-identity_en) - Yannik Goldgräbe
 * January 16: OPEN
 * January 23: Understandable VC Claim Data via Standard Ontologies -  Jim Schoening and Casey Rock
+* January 30: OIX's Global Policy Metadata Framework - Nick Mothershaw and Don Thibeau
