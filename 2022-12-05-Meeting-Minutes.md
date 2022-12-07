@@ -1,4 +1,4 @@
-Recording (to come)
+[Recording](https://zoom.us/rec/play/plBxGJSzq6UNIFMY8sk0OC7-Fq58tCjFW2fALUJ13Rs1rwOxu2Eq9aJorAdk7fi5UTx7uT1hQvnW4_f6.onKar9Qp1-Dfw82x?continueMode=true&_x_zm_rtaid=Jjgh6bj3Q-6YePLNyRwbww.1670424751001.09a9bfb0fbd31e30faaedb48756d4f9a&_x_zm_rhtaid=850)
 
 # Agenda
 * DCC's Learner Credentials Wallet - Dmitri Zagidulin, Brandon Muramatsu, Kerri Lemoie
