@@ -13,6 +13,6 @@ Upcoming Meetings:
 * January 2 : MEETING CANCELLED
 * January 9: proprietary architectural variant of the [European Digital Identity Wallet](https://ec.europa.eu/info/strategy/priorities-2019-2024/europe-fit-digital-age/european-digital-identity_en) - Yannik Goldgräbe
 * January 16: OPEN
-* January 23: OPEN
+* January 23: Veramo framework - Mircea Nistor
 * January 30: OIX's Global Policy Metadata Framework - Nick Mothershaw and Don Thibeau
 * Future: Understandable VC Claim Data via Standard Ontologies -  Jim Schoening and Casey Rock
