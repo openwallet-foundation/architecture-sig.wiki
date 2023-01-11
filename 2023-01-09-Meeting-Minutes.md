@@ -7,7 +7,7 @@
 * Compare to Conceptual Architecture of OWF
 
 # Discussion
-* Yannik Goldgräbe presented
+* Yannik Goldgräbe presented [comuny_owf_eudi_architecture_20230109.pdf](https://github.com/openwallet-foundation/architecture-task-force/files/10393762/comuny_owf_eudi_architecture_20230109.pdf)
 
 # Chat
 ```
