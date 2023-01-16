@@ -9,7 +9,7 @@
 * [[2022-10-03 Meeting Minutes]]
 
 Upcoming Meetings:
-* January 16: OPEN
+* January 16: CANCELLED
 * January 23: Veramo framework - Mircea Nistor
 * January 30: OIX's Global Policy Metadata Framework - Nick Mothershaw and Don Thibeau
 * Future: Understandable VC Claim Data via Standard Ontologies -  Jim Schoening and Casey Rock
