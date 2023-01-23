@@ -10,7 +10,7 @@
   - Where we want to go
 
 # Discussion
-* Mircea Nistor presented [Veramo - Open Wallet Foundation - Jan 2023.pdf](https://github.com/openwallet-foundation/architecture-task-force/files/10483746/Veramo.-.Open.Wallet.Foundation.-.Jan.2023.pdf) [Google Doc link](https://docs.google.com/presentation/d/1Tw2oHRuDiaqT5giHPZOhBfRmwvFN0mgc_DYEJ3hEfMM/edit?usp=sharing)
+* Mircea Nistor presented [Veramo - Open Wallet Foundation - Jan 2023.pdf](https://github.com/openwallet-foundation/architecture-task-force/files/10483746/Veramo.-.Open.Wallet.Foundation.-.Jan.2023.pdf) ([Google Doc link](https://docs.google.com/presentation/d/1Tw2oHRuDiaqT5giHPZOhBfRmwvFN0mgc_DYEJ3hEfMM/edit?usp=sharing))
 
 # Chat Log
 ```
