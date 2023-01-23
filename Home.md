@@ -1,3 +1,4 @@
+* [[2023-01-23 Meeting Minutes]]
 * [[2023-01-09 Meeting Minutes]]
 * [[2022-12-12 Meeting Minutes]]
 * [[2022-12-05 Meeting Minutes]]
