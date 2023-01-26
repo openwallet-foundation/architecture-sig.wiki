@@ -10,7 +10,8 @@
 * [[2022-10-03 Meeting Minutes]]
 
 Upcoming Meetings:
-* January 23: Veramo framework - Mircea Nistor
 * January 30: OIX's Global Policy Metadata Framework - Nick Mothershaw and Don Thibeau
 * February 6: ToIP Technology Architecture V1.0 spec and the launch of the ToIP Trust Spanning Protocol Task Force - Drummond Reed and Wenjing Chu
+* February 13: DIDComm - Sam Curren
+* February 20: Hyperledger Aries Code Base - Sam Curren/Aries Community
 * Future: Understandable VC Claim Data via Standard Ontologies -  Jim Schoening and Casey Rock
