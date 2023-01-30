@@ -1,4 +1,4 @@
-Recording to come
+[Recording](https://zoom.us/rec/play/Y_4C9yFwau-y52Qo-0u1pKFPS_2wwjhcdYmQOyctn9-zPV73fPzcalAlvx7eMwsDk0mdAQMKPgSsYLKs.N5qeX6Rixd01zpKb?continueMode=true&_x_zm_rtaid=BlldUfBST1Gf1jiUoymbiA.1675115242655.e6ba1ac41aebb6677204eb321bd45c4d&_x_zm_rhtaid=380)
 
 # Agenda
 * OIX Global Interoperability Update
