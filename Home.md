@@ -1,3 +1,4 @@
+* [[2023-02-06 Meeting Minutes]]
 * [[2023-01-30 Meeting Minutes]]
 * [[2023-01-23 Meeting Minutes]]
 * [[2023-01-09 Meeting Minutes]]
@@ -11,7 +12,6 @@
 * [[2022-10-03 Meeting Minutes]]
 
 Upcoming Meetings:
-* February 6: ToIP Technology Architecture V1.0 spec and the launch of the ToIP Trust Spanning Protocol Task Force - Drummond Reed and Wenjing Chu
 * February 13: DIDComm - Sam Curren
 * February 20: Hyperledger Aries Code Base - Sam Curren/Aries Community
 * Future: Understandable VC Claim Data via Standard Ontologies -  Jim Schoening and Casey Rock
