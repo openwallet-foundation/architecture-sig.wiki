@@ -6,7 +6,7 @@
 # Discussion
 * Drummond Reed reviewed the [ToIP Trust Spanning Protocol blog post](https://trustoverip.org/blog/2023/01/05/the-toip-trust-spanning-protocol/)
   - Call for participation in the [task force](https://wiki.trustoverip.org/display/HOME/Trust+Spanning+Protocol+Task+Force)
-* [An Architecture for Interoperable Wallets](https://github.com/openwallet-foundation/architecture-task-force/files/10669299/An.Architecture.for.Interoperable.Open.Wallets.pdf) - Wenjing Chu
+* Wenjing Chu presented [An Architecture for Interoperable Wallets](https://github.com/openwallet-foundation/architecture-task-force/files/10669299/An.Architecture.for.Interoperable.Open.Wallets.pdf) 
 
 Chat Log
 ```
