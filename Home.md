@@ -1,17 +1,17 @@
-* [[2023-02-06 Meeting Minutes]]
-* [[2023-01-30 Meeting Minutes]]
-* [[2023-01-23 Meeting Minutes]]
-* [[2023-01-09 Meeting Minutes]]
-* [[2022-12-12 Meeting Minutes]]
-* [[2022-12-05 Meeting Minutes]]
-* [[2022-11-28 Meeting Minutes]]
-* [[2022-11-21 Meeting Minutes]]
-* [[2022-10-31 Meeting Minutes]]
-* [[2022-10-24 Meeting Minutes]]
-* [[2022-10-10 Meeting Minutes]]
-* [[2022-10-03 Meeting Minutes]]
+* [[2023-02-13 Meeting Minutes]] - DIDComm
+* [[2023-02-06 Meeting Minutes]] - ToIP Trust Spanning Protocol
+* [[2023-01-30 Meeting Minutes]] - OIX Global Interoperability Update
+* [[2023-01-23 Meeting Minutes]] - Veramo Framework
+* [[2023-01-09 Meeting Minutes]] - Comuny Proprietary EUDI Reference Architecture
+* [[2022-12-12 Meeting Minutes]] - Swirlsd Wallet Key Management
+* [[2022-12-05 Meeting Minutes]] - DCC's Learner Credentials Wallet
+* [[2022-11-28 Meeting Minutes]] - Notary Seal Use Case Discussion
+* [[2022-11-21 Meeting Minutes]] - LA Wallet
+* [[2022-10-31 Meeting Minutes]] - Farm Worker Use Case
+* [[2022-10-24 Meeting Minutes]] - Metaverse wallet, use case discussion
+* [[2022-10-10 Meeting Minutes]] - Use case discussion
+* [[2022-10-03 Meeting Minutes]] - Conceptual architecture discussion
 
 Upcoming Meetings:
-* February 13: DIDComm - Sam Curren
 * February 20: Hyperledger Aries Code Base - Sam Curren/Aries Community
 * Future: Understandable VC Claim Data via Standard Ontologies -  Jim Schoening and Casey Rock
