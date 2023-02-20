@@ -1,3 +1,4 @@
+* [[2023-02-20 Meeting Minutes]] - Hyperledger Aries Code Base
 * [[2023-02-13 Meeting Minutes]] - DIDComm
 * [[2023-02-06 Meeting Minutes]] - ToIP Trust Spanning Protocol
 * [[2023-01-30 Meeting Minutes]] - OIX Global Interoperability Update
@@ -13,5 +14,4 @@
 * [[2022-10-03 Meeting Minutes]] - Conceptual architecture discussion
 
 Upcoming Meetings:
-* February 20: Hyperledger Aries Code Base - Sam Curren/Aries Community
 * Future: Understandable VC Claim Data via Standard Ontologies -  Jim Schoening and Casey Rock
