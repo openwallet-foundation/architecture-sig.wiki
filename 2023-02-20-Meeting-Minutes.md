@@ -1,4 +1,4 @@
-[Recording - not yet available]()
+[Recording](https://zoom.us/rec/play/RXMT1C2vwPVTGuOCYFLZtPAOSQpbbDizJKyB6mHJTnKwqrkc3V40S2qN5yEDV22WwqlcNbJvpJr7ybm0.4NdCYPg-Ftc5XPrJ?startTime=1676919259000)
 
 # Agenda
 * Hyperledger Aries Code Base - Sam Curren, Stephen Curran, Timo Glastra
