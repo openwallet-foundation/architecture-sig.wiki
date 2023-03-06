@@ -5,7 +5,7 @@
 * Future of Task Force
 
 # Discussion
-* Harm presented [EIF Toolbox](https://joinup.ec.europa.eu/collection/nifo-national-interoperability-framework-observatory/solution/eif-toolbox) and his ArchiMate architecture models
+* Harm Jan Arendshorst presented [EIF Toolbox](https://joinup.ec.europa.eu/collection/nifo-national-interoperability-framework-observatory/solution/eif-toolbox) and his ArchiMate architecture models
 * Discussion around the future of the task force. Decided that this meeting would continue but switch to an Outside Architecture Special Interest Group (SIG). We will continue to have meetings to discuss what others are doing architecturally outside of the OWF. TAC will decide if a specific task force is needed going forward and what the specific task is that needs to be accomplished.
 
 # Chat Log
