@@ -1,3 +1,4 @@
+* [[2023-04-03 Meeting Minutes]] - Digital Wallet Engine Architecture Topics Brainstorm
 * [[2023-03-27 Meeting Minutes]] - European Interoperability Test Bed
 * [[2023-03-06 Meeting Minutes]] - European Interoperability Framework and Architecture Models
 * [[2023-02-27 Meeting Minutes]] - W3C VC 2.0 Working Group Miami Meeting
