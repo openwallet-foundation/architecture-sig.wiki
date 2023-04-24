@@ -13,3 +13,4 @@
 * Debrief from IIW
   * OWF Introduction
   * Conversations on contributing to OWF
+  * ["My IIW 36 Summary" from Mathieu Glaude of Northern Block](https://lists.openwallet.foundation/g/TAC/message/46)
