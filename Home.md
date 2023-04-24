@@ -1,3 +1,4 @@
+* [[2023-04-24 Meeting Minutes]] - VC API and IIW Debrief
 * [[2023-04-10 Meeting Minutes]] - Digital Wallet Engine Architecture Topics Discussion
 * [[2023-04-03 Meeting Minutes]] - Digital Wallet Engine Architecture Topics Brainstorm
 * [[2023-03-27 Meeting Minutes]] - European Interoperability Test Bed
