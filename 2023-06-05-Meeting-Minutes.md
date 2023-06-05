@@ -7,10 +7,10 @@
 # Discussion
 - EUDI ARF Key Storage Requirements with Torsten Lodderstedt
     - Torsten discussed the requirements and clarified that only Type 1 configurations require keys to be stored on hardware
-    - ![European Digital Identity Wallet Architecture and Reference Framework Cryptographic Key Requirements](https://github.com/openwallet-foundation/architecture-sig/assets/5951734/99a4c828-2007-433f-8b5f-544be6aab479)
+      ![European Digital Identity Wallet Architecture and Reference Framework Cryptographic Key Requirements](https://github.com/openwallet-foundation/architecture-sig/assets/5951734/99a4c828-2007-433f-8b5f-544be6aab479)
     - Torsten answered a number of questions related to keys and the EUDI ARF
 - Key Management Services Updates with Bruno
-    - Bruno covered the additions that were made to the [conceptual architecture for key management services](https://github.com/openwallet-foundation/architecture-sig/pull/51)
+    - Bruno covered the additions that were made to the [conceptual architecture for key management services PR](https://github.com/openwallet-foundation/architecture-sig/pull/51)
         - Crypto agility principle
         - Commonly supported crypto primitives by HSMs and secure enclaves
     - No changes requested to the materials
