@@ -1,4 +1,4 @@
-[recording]()
+[recording](https://zoom.us/rec/play/_FiNDqG2U1Mr4MWSV2PzPtVtZsi9_C5n44EN8IvC7aEQzWXWtO5bbv-7gG-bnFeddm8g7Ojp66eRX1Wm.36gXZSEiuzABrE34?canPlayFromShare=true&from=share_recording_detail&continueMode=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fzoom.us%2Frec%2Fshare%2FTdvJ2IqC-jBjGImPJu-hG3L0rXrtz0xNHQaHJjYDI8VOkMTyE_0GIT9rei47fnM5.jPfV2DwtARPrJiZo)
 
 # Agenda
 - EUDI ARF Key Storage Requirements with Torsten Lodderstedt
