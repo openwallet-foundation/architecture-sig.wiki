@@ -1,3 +1,4 @@
+* [[2023-06-12 Meeting Minutes]]
 * [[2023-06-05 Meeting Minutes]] - Key Management Services Conceptual Architecture (cont.) + Discussion of Key Storage Requirements for EUDI ARF
 * [[2023-05-22 Meeting Minutes]] - Key Management Services Conceptual Architecture (cont.)
 * [[2023-05-15 Meeting Minutes]] - Key Management Services Conceptual Architecture
