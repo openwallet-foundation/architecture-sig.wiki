@@ -1,3 +1,5 @@
+[recording](https://zoom.us/rec/play/G6th7B8KxejeVqvm_VdSTR9AaX3vPMDZvODYhGlip03iTgCdepgmFb59XkzTbix5TTUZnFlSAGrW0-_4.cge1rSto-3K8IT2i)
+
 # Agenda
 * Architecture Components - Juliana Cafik and Dan Bachenheimer
 
