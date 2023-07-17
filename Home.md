@@ -1,3 +1,4 @@
+* [[2023-07-17 Meeting Minutes]] - Privacy and Consent
 * [[2023-07-10 Meeting Minutes]] - Architecture Components
 * [[2023-06-19 Meeting Minutes]] - Mechanisms for Securely Exchanging Wallet Contents (cont.)
 * [[2023-06-12 Meeting Minutes]] - Mechanisms for Securely Exchanging Wallet Contents
