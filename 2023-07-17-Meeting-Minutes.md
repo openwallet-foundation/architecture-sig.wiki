@@ -1,4 +1,4 @@
-[recording]()
+[recording](https://zoom.us/rec/play/zC1WcODZs1efOck20O_F7Wq2oLelG6BZBllANJ9KQQ8-Bws6hLYDPOQQhWmRlvzAb9cUa-5_TMT9Z22f.luShEPJ4AbC73d9Y)
 
 # Agenda
 * Privacy and Consent - Tom Jones
