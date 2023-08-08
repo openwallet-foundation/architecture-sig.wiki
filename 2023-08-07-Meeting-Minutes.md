@@ -1,4 +1,4 @@
-[recording]()
+[recording](https://zoom.us/rec/play/ju5kpQ_sfBOj7m4Wuw8i1kHRtnpg42ozwKQ0AxFI86WftU3TgOD8Asjbw6nrN7QQS8et0pJDrJ6alZfF.KM00BQ9F5knhjbtk)
 
 # Agenda
 - Accessibility - Tom Jones
