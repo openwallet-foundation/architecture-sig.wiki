@@ -1,3 +1,4 @@
+* [[2023-08-21 Meeting Minutes]] - US Department of Homeland Security RFP on Privacy Preserving Digital Credential Wallets and Verifiers
 * [[2023-08-14 Meeting Minutes]] - Continue Defining Architecture Components (Authentication and KMS)
 * [[2023-08-07 Meeting Minutes]] - Continue Defining Architecture Components (Accessibility)
 * [[2023-07-31 Meeting Minutes]] - Continue Defining Architecture Components (Digital Container Code Base, Credential Profiles, Authentication)
