@@ -1,4 +1,4 @@
-[recording]()
+[recording](https://zoom.us/rec/play/BtjFzNlL2s4V9FLQVaIPX18OL2ysqOFtkyaAexwv2bOkM55HZifqYIz5ottf6OG272JJdW_9NFaLOG8Z.gJzvXgtkYi2JSoiT)
 
 # Agenda
 - US Department of Homeland Security RFP on Privacy Preserving Digital Credential Wallets and Verifiers - Anil John
