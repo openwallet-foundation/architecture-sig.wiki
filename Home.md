@@ -1,3 +1,4 @@
+* [[2023-09-11 Meeting Minutes]] - Selective Disclosure and Zero-Knowledge Proofs Applied to Electronic Attestations of Attributes
 * [[2023-08-28 Meeting Minutes]] - Continue Defining Architecture Components (KMS PR and Attestations)
 * [[2023-08-21 Meeting Minutes]] - US Department of Homeland Security RFP on Privacy Preserving Digital Credential Wallets and Verifiers
 * [[2023-08-14 Meeting Minutes]] - Continue Defining Architecture Components (Authentication and KMS)
