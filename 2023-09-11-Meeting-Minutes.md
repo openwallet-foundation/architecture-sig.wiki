@@ -1,5 +1,6 @@
 # Agenda
-* Selective Disclosure and Zero-Knowledge Proofs Applied to Electronic Attestations of Attributes - Sebastian Elfors
+* Selective Disclosure and Zero-Knowledge Proofs Applied to Electronic Attestations of Attributes - Sebastian Elfors and Peter Lee Altmann
 
 # Discussion
-* Sebastion presented [Selective disclosure - ETSI TR 119 476[44].pdf](https://github.com/openwallet-foundation/architecture-sig/files/12550953/Selective.disclosure.-.ETSI.TR.119.476.44.pdf)
+* Sebastion and Peter presented [Selective disclosure - ETSI TR 119 476[98].pdf](https://github.com/openwallet-foundation/architecture-sig/files/12561310/Selective.disclosure.-.ETSI.TR.119.476.98.pdf)
+
