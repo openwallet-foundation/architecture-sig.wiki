@@ -1,3 +1,5 @@
+[recording](https://zoom.us/rec/play/yarnIuCN3nbAwDC0WBW5LI3BwFzHu19j9J0yk-FkJQ8zbNURoOpgWmo4lJ6BzWsUHFsugfnRyZ52izKs.kaLVwUiBOg-KfUaA)
+
 # Agenda
 * Selective Disclosure and Zero-Knowledge Proofs Applied to Electronic Attestations of Attributes - Sebastian Elfors and Peter Lee Altmann
 
