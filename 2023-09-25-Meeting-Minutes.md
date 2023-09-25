@@ -1,4 +1,4 @@
-[recording]()
+[recording](https://zoom.us/rec/share/ufzFKt-qetnJmDFTw5ZrhhXGGCYBv4IXbd1bI6QuyVr2yiWf30vriCQHwJWyv4gA.To2fJZI9QHlpXtaX)
 
 # Agenda
 - App Attestation - Clécio Varjão
