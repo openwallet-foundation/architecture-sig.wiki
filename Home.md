@@ -1,3 +1,4 @@
+* [[2023-09-25 Meeting Minutes]] - App Attestation
 * [[2023-09-18 Meeting Minutes]] - Continue Defining Architecture Components (KMS PR and Attestations)
 * [[2023-09-11 Meeting Minutes]] - Selective Disclosure and Zero-Knowledge Proofs Applied to Electronic Attestations of Attributes
 * [[2023-08-28 Meeting Minutes]] - Continue Defining Architecture Components (KMS PR and Attestations)
