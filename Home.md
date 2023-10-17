@@ -1,3 +1,4 @@
+* [[2023-10-16 Meeting Minutes]] - Review Face-to-Face Developer Outputs
 * [[2023-10-02 Meeting Minutes]] - Continue Discussing Architecture Components 
 * [[2023-09-25 Meeting Minutes]] - App Attestation
 * [[2023-09-18 Meeting Minutes]] - Continue Defining Architecture Components (KMS PR and Attestations)
