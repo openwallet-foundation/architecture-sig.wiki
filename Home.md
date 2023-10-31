@@ -1,3 +1,5 @@
+* [[2023-10-30 Meeting Minutes]] - Review "[Why Trust Any Request for Verification?](https://lists.openwallet.foundation/g/technical-discuss/attachment/214/0/Why%20trust%20any%20request%20for%20Verification.docx)"
+* [[2023-10-23 Meeting Minutes]] - Cancelled Meeting - although a number of folks joined and discussed random topics
 * [[2023-10-16 Meeting Minutes]] - Review Face-to-Face Developer Outputs
 * [[2023-10-02 Meeting Minutes]] - Continue Discussing Architecture Components 
 * [[2023-09-25 Meeting Minutes]] - App Attestation
