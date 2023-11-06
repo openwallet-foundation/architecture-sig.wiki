@@ -5,4 +5,4 @@
 
 # Discussion
 - Tom reviewed "[Why Trust Any Request for Verification?](https://lists.openwallet.foundation/g/technical-discuss/attachment/214/0/Why%20trust%20any%20request%20for%20Verification.docx)" during the calls. A number of updates have been made.
-- We will put the document here on GitHub and others who have thoughts or feedback can create a pull request to update.
+- We will put the [document here on GitHub](https://github.com/openwallet-foundation/architecture-sig/blob/main/docs/papers/why-trust-any-request-for-verification.md) and others who have thoughts or feedback can create a pull request to update.
