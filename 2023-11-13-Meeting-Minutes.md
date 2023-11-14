@@ -1,4 +1,4 @@
-[recording]()
+[recording](https://zoom.us/rec/share/x-R8Ug9BTUHtKznNCK3cXMi6gg3BOSP4zC2O7pyzwNq8Q0dZ4xXdK-ENuxtJreQ.a5-fUD5ZR9PtxoJc)
 
 # Agenda
 - Google Chrome Team Identity Credentials API
