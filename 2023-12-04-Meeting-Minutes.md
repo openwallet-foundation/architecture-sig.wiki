@@ -1,4 +1,4 @@
-[recording]()
+[recording](https://zoom.us/rec/share/dBLIMbXBhKq0fd8_bZO0P5vSiPRbWmkLrgHqO1WvhAIBfpi8Wj48EZYTJL7S4dy6.A2yoUZCtGqTkXPrK)
 
 # Agenda
 - Continue Discussing Architecture Components (Security)
