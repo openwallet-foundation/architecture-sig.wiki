@@ -1,3 +1,4 @@
+* [[2023-12-11 Meeting Minutes]] - Discuss deliverable
 * [[2023-12-04 Meeting Minutes]] - Continue Discussing Architecture Components (Security)
 * [[2023-11-13 Meeting Minutes]] - Google Chrome Team Identity Credentials API
 * [[2023-10-30 Meeting Minutes]] - Review "[Why Trust Any Request for Verification?](https://lists.openwallet.foundation/g/technical-discuss/attachment/214/0/Why%20trust%20any%20request%20for%20Verification.docx)"
