@@ -1,3 +1,4 @@
+* [[2024-01-08 Meeting Minutes]] - Discuss Whitepaper Draft
 * [[2023-12-11 Meeting Minutes]] - Discuss deliverable
 * [[2023-12-04 Meeting Minutes]] - Continue Discussing Architecture Components (Security)
 * [[2023-11-13 Meeting Minutes]] - Google Chrome Team Identity Credentials API
