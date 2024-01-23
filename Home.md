@@ -1,3 +1,4 @@
+* [[2024-01-22 Meeting Minutes]] - Continue discussion of Whitepaper Draft (Complete Principles and Patterns)
 * [[2024-01-15 Meeting Minutes]] - Continue discussion of Whitepaper Draft
 * [[2024-01-08 Meeting Minutes]] - Discuss Whitepaper Draft
 * [[2023-12-11 Meeting Minutes]] - Discuss deliverable
