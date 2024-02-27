@@ -1,3 +1,7 @@
+* [[2024-02-26 Meeting Minutes]] - Assignments for sections of the Whitepaper Draft
+* [[2024-02-12 Meeting Minutes]] - Continue discussion of the Whitepaper Draft
+* [[2024-02-05 Meeting Minutes]] - Continue discussion of the Whitepaper Draft
+* [[2024-01-29 Meeting Minutes]] - Continue discussion of the Whitepaper Draft
 * [[2024-01-22 Meeting Minutes]] - Continue discussion of Whitepaper Draft (Complete Principles and Patterns)
 * [[2024-01-15 Meeting Minutes]] - Continue discussion of Whitepaper Draft
 * [[2024-01-08 Meeting Minutes]] - Discuss Whitepaper Draft
