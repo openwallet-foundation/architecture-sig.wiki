@@ -1,3 +1,4 @@
+* [[2024-03-25 Meeting Minutes]] - Accenture Universal Wallet Reference Architecture High-Level Overview
 * [[2024-03-18 Meeting Minutes]] - Whitepaper Draft - review introduction section
 * [[2024-03-11 Meeting Minutes]] - Discuss Wallet Stacks
 * [[2024-02-26 Meeting Minutes]] - Assignments for sections of the Whitepaper Draft
