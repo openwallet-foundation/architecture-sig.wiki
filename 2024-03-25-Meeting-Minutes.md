@@ -4,7 +4,7 @@
 - Review Accenture's Universal Wallet Reference Architecture to see how we might use it for the OWF
 
 # Discussion
-- Tracy reviewed [Accenture's Universal Wallet Reference Architecture High-level Overview](https://cdn.discordapp.com/attachments/1024688298389688360/1221915176773619812/Accenture-Universal-Wallet-Reference-Architecture-high-level-overview-for-OWF.pdf?ex=66145030&is=6601db30&hm=43cc0fdcd8bac03c4db0316d9f5a309655a934d0a3723a1fa69741470496bd7d&)
+- Tracy reviewed [Accenture's Universal Wallet Reference Architecture High-level Overview](https://cdn.discordapp.com/attachments/1024688298389688360/1222989310392008744/Accenture-Universal-Wallet-Reference-Architecture-high-level-overview-for-OWF.pdf?ex=6618388d&is=6605c38d&hm=156dcb8fd53c362985ee6d54486904f34d06d20a6e41645ee5b4bbe072220bba&)
     - Principles: Multi-Purpose
         - Keith questioned whether these principles should comment on the certification processes for the underlying modules to ensure that they are ready for any standards certification that is required (say by mDL or EUDI).
         - We do not mention anything about certification processes, but we could add something around this topic.
