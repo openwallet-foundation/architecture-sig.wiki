@@ -2,10 +2,10 @@
 * [[2024-06-17 Meeting Minutes]] - Updates on whitepaper (discussion of project maps)
 * [[2024-06-10 Meeting Minutes]] - EIC updates, meeting schedule, whitepaper updates
 * [[2024-05-06 Meeting Minutes]] - Whitepaper updates, discussion on how whitepaper gets used by projects
-* [[2024-04-29 Meeting Minutes]]
-* [[2024-04-22 Meeting Minutes]]
-* [[2024-04-08 Meeting Minutes]]
-* [[2024-04-01 Meeting Minutes]]
+* [[2024-04-29 Meeting Minutes]] - Discuss new whitepaper format
+* [[2024-04-22 Meeting Minutes]] - Conference updates, whitepaper concerns
+* [[2024-04-08 Meeting Minutes]] - Discuss comments on whitepaper draft
+* [[2024-04-01 Meeting Minutes]] - Architecture SIG update to the TAC
 * [[2024-03-25 Meeting Minutes]] - Accenture Universal Wallet Reference Architecture High-Level Overview
 * [[2024-03-18 Meeting Minutes]] - Whitepaper Draft - review introduction section
 * [[2024-03-11 Meeting Minutes]] - Discuss Wallet Stacks
