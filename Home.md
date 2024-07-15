@@ -1,3 +1,4 @@
+* [[2024-07-15 Meeting Minutes]] - Welcome new joiners, whitepaper update and next steps
 * [[2024-06-24 Meeting Minutes]] - Updates on progress of whitepaper and next steps, updates on DICE
 * [[2024-06-17 Meeting Minutes]] - Updates on whitepaper (discussion of project maps)
 * [[2024-06-10 Meeting Minutes]] - EIC updates, meeting schedule, whitepaper updates
